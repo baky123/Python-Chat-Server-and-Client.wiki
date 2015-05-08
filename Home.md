@@ -1,4 +1,4 @@
-# Welcome to the Python-Chat-Server-and-Client wiki!    
+# Welcome to the Chat wiki!    
 
 
 ## Currently planned features:  
