@@ -1,6 +1,3 @@
-# Welcome to the Chat wiki!    
-
-
 ## Currently planned features:  
 * Time stamps
 * Colouring of the different users (may not work)
